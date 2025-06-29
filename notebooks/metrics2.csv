@@ -1,8 +1,3 @@
-Metric,Value
-TP,88094.0
-FP,33407.0
-TN,398284.0
-FN,19391.0
-Precision,0.7250475304730002
-Recall,0.8195934316416245
-F1,0.769426951866053
+version https://git-lfs.github.com/spec/v1
+oid sha256:e27a08d17ed376bb50717c2aeec3a9bc907716efed85a3915f7a479821095ff4
+size 142
