@@ -52,8 +52,6 @@ jupyter notebook notebooks/
 
 Corre los notebooks en orden: 01, luego 02 y al final 03. Spark arranca en modo local con `local[*]`.
 
-> Los notebooks leen los datos de `../Data`, pero la carpeta del repo se llama `data`. En Windows funciona igual. En Linux o macOS cambia `DATA_DIR` a `"data"` en la celda de rutas.
-
 ## Stack
 
 PySpark 3.4 · Spark SQL · Spark ML · pandas · matplotlib · seaborn · Git LFS
