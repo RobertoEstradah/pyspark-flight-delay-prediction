@@ -15,11 +15,10 @@ El modelo base casi nunca se equivoca cuando predice retraso, pero solo detecta 
 
 ## Pipeline
 
-```
-flights.csv ──► 01 auditoría ──► 02 limpieza ──► flights_binarizado.csv ──► 03 modelo ──► metrics.csv
- 2,702,218        esquema, nulos,   dropDuplicates,     2,696,657 filas          Spark ML      metrics2.csv
- filas            duplicados        label = ArrDelay>15
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pipeline-dark.png">
+  <img src="docs/pipeline-light.png" alt="Pipeline: flights.csv (2,702,218 filas) → auditoría → limpieza → flights_binarizado (2,696,657) → split 80/20 → pipeline Spark ML con CrossValidator → F1 0.77, AUC-ROC 0.925" width="1000">
+</picture>
 
 | Notebook | Qué hace |
 |---|---|
